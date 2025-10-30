@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semaforo Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!--status da conexão Mqtt-->
+    <div id="mqtt-status" class="status-reconectando">MQTT: Reconectando</div>
+
+
+    <div class="container">
+        <div class="semaforo">
+
+         <div class="led" id="vermelho"></div>
+         <div class="led" id="amarelo"></div>
+         <div class="led" id="verde"></div>
+
+        </div>
+
+        <div class="controle">
+            <button class="action-btn btnvermelho" onclick="enviarControle('vermelho')">Vermelho</button>
+            <button class="action-btn btnamarelo" onclick="enviarControle('amarelo')">Amarelo</button>
+            <button class="action-btn btnverde" onclick="enviarControle('verde')">Verde</button>
+            <button class="action-btn automatico" onclick="enviarControle('automatico')">Automático</button>
+            <button class="action-btn desligado" onclick="enviarControle('intermitente')">Intermitente</button>
+            <button class="action-btn desligado" onclick="enviarControle('desligado')">Desligado</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
